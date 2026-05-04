@@ -6,6 +6,12 @@ Robot Plaza is an Arduino Mega 2560 competition robot developed by **Hex Team** 
 
 ---
 
+## Competition Report
+
+The HEX Team Plaza Competition report is available here:
+
+[View HEX Team Report](competition_data/HEX%20TEAM.pdf)
+
 ## Main Features
 
 - Bluetooth manual control using single-character commands through `Serial1`
